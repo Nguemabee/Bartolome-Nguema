@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Maintenance Informatique | IT Services</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body { background-color: #f8f9fa; }
+        .hero {
+            background: linear-gradient(135deg, #1e3a8a, #2563eb);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+        .lang { display: none; }
+        footer {
+            background-color: #111827;
+            color: white;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">IT Maintenance</a>
+        <div class="ms-auto">
+            <button class="btn btn-outline-light btn-sm" onclick="setLang('fr')">FR</button>
+            <button class="btn btn-outline-light btn-sm" onclick="setLang('es')">ES</button>
+            <button class="btn btn-outline-light btn-sm" onclick="setLang('en')">EN</button>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero mt-5">
+    <div class="container">
+        <h1>Maintenance Informatique Professionnelle</h1>
+        <p>Windows • Mac • Réseaux • Électricité • Télécommunications</p>
+    </div>
+</div>
+
+<div class="container my-5">
+
+    <!-- FR -->
+    <div id="fr" class="lang">
+        <h2>🇫🇷 Services</h2>
+        <p>
+            Technicien spécialisé en <strong>maintenance informatique Windows et macOS</strong>,
+            j’interviens auprès des <strong>particuliers et des entreprises</strong>.
+        </p>
+        <ul>
+            <li>Installation, configuration et dépannage PC & Mac</li>
+            <li>Maintenance préventive et corrective</li>
+            <li>Installations électriques informatiques</li>
+            <li>Réseaux, câblage et télécommunications</li>
+            <li>Sécurisation et sauvegarde des données</li>
+        </ul>
+    </div>
+
+    <!-- ES -->
+    <div id="es" class="lang">
+        <h2>🇪🇸 Servicios</h2>
+        <p>
+            Técnico especializado en <strong>mantenimiento informático Windows y macOS</strong>,
+            para <strong>particulares y empresas</strong>.
+        </p>
+        <ul>
+            <li>Instalación, configuración y reparación de PC y Mac</li>
+            <li>Mantenimiento preventivo y correctivo</li>
+            <li>Instalaciones eléctricas informáticas</li>
+            <li>Redes, cableado y telecomunicaciones</li>
+            <li>Copias de seguridad y seguridad de datos</li>
+        </ul>
+    </div>
+
+    <!-- EN -->
+    <div id="en" class="lang">
+        <h2>🇬🇧 Services</h2>
+        <p>
+            IT technician specialized in <strong>Windows and macOS maintenance</strong>,
+            serving <strong>individuals and businesses</strong>.
+        </p>
+        <ul>
+            <li>PC & Mac installation, setup and troubleshooting</li>
+            <li>Preventive and corrective maintenance</li>
+            <li>IT electrical installations</li>
+            <li>Networking, cabling and telecommunications</li>
+            <li>Data backup and security</li>
+        </ul>
+    </div>
+
+    <!-- CONTACT -->
+    <hr class="my-5">
+
+    <h2 class="text-center mb-4">📩 Contact</h2>
+    <form>
+        <div class="row">
+            <div class="col-md-6 mb-3">
+                <input type="text" class="form-control" placeholder="Nom / Name" required>
+            </div>
+            <div class="col-md-6 mb-3">
+                <input type="email" class="form-control" placeholder="Email" required>
+            </div>
+        </div>
+        <div class="mb-3">
+            <textarea class="form-control" rows="5" placeholder="Message" required></textarea>
+        </div>
+        <div class="text-center">
+            <button class="btn btn-primary btn-lg">Envoyer / Send</button>
+        </div>
+    </form>
+
+</div>
+
+<footer class="text-center">
+    <p>
+        📞 +34 653 994 532 | 📧 nguemabee@email.com
+    </p>
+    <p>© 2025 - IT Maintenance Services</p>
+</footer>
+
+<!-- JS -->
+<script>
+    function setLang(lang) {
+        document.querySelectorAll('.lang').forEach(el => el.style.display = 'none');
+        document.getElementById(lang).style.display = 'block';
+    }
+    setLang('fr');
+</script>
+
+</body>
+</html>
